@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="panels" onclick="toggleOpen(event)"></header>
+    <script>
+        const myPanel = [
+            { word:"asd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
+            { word:"asd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
+            { word:"asd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
+            { word:"asdd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},      
+        ];
+        myPanel.forEach(obj => document.querySelector('.panels').innerHTML += `
+            <div class="panel ${obj.word}">${obj.word}</div>
+        `)
+        const panelList = document.querySelectorAll('.panel')
+        panelList.forEach((panel,index) => panel.style.backgroundImage = `url(${myPanel[index].photo})` )
+
+        const toggleOpen = (e) => {
+            if (e.target.classList.contains('open')) {
+                e.target.classList.remove('open')
+            } else {
+                panelList.forEach(panel => panel.classList.remove('open'))
+                e.target.classList.add('open')
+            }
+                
+        }
+    </script>
+</body>
+</html>
