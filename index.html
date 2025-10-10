@@ -8,12 +8,13 @@
 </head>
 <body>
     <header class="panels" onclick="toggleOpen(event)"></header>
+    <h1 class="motto">KEEP CALM AND DRIVE</h1>
     <script>
         const myPanel = [
-            { word:"asd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
-            { word:"asd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
-            { word:"asd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
-            { word:"asdd", photo: "https://images.unsplash.com/photo-1698612769032-498c185cb333?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},      
+            { word:"ellegance", photo: "https://images.unsplash.com/photo-1576425955345-f48eae74fc44?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
+            { word:"drive", photo: "https://images.unsplash.com/photo-1721191151936-36e98c7b6d99?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
+            { word:"technology", photo: "https://images.unsplash.com/photo-1728116693268-125c5d6ad9e2?q=80&w=1229&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},
+            { word:"nature", photo: "https://plus.unsplash.com/premium_photo-1671639169186-417decb31739?q=80&w=1213&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"},      
         ];
         myPanel.forEach(obj => document.querySelector('.panels').innerHTML += `
             <div class="panel ${obj.word}">${obj.word}</div>
